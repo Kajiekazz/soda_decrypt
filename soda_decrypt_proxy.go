@@ -44,7 +44,7 @@ func handleDecrypt(w http.ResponseWriter, r *http.Request) {
 		targetURL = decodedURL
 	}
 
-	log.Printf("解密请求: %s", targetURL[:60]+"...")
+	log.Printf("解密请求: %s", targetURL)
 
 	// 下载加密文件
 	resp, err := http.Get(targetURL)
